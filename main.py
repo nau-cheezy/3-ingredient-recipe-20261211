@@ -3,6 +3,11 @@
 
 import os
 
+# Why the cold pan works: starting skin-down in a cold pan lets the fat
+# render out slowly instead of seizing, so the skin turns deeply crisp
+# instead of burning. Leave the thighs untouched — moving them tears the
+# skin before it can crackle. Honey and soy finish the glaze in the pan.
+
 LINE = "Sear chicken thighs skin-down in a cold pan with honey and soy, untouched till the skin crackles \u2014 sticky, salty-sweet, tastes like a $35 bistro main."
 
 
